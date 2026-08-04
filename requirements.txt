@@ -1,0 +1,8 @@
+opencv-python
+ultralytics
+numpy
+pandas
+scikit-learn
+openpyxl
+pillow
+streamlit
